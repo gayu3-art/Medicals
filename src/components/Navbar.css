@@ -1,0 +1,185 @@
+.navbar {
+  background: #ffffff;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #f1f5f9;
+  height: 5rem;
+}
+
+.navbar-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  height: 100%;
+}
+
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.logo-link {
+  text-decoration: none;
+}
+
+.logo-name {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+}
+
+/* Desktop Menu */
+.desktop-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  color: #475569;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.7rem 1.2rem;
+  text-decoration: none;
+  border-radius: 1rem;
+  transition: all 0.25s ease;
+}
+
+.nav-link:hover {
+  color: #4caf50;
+  background: #f0fdf4;
+}
+
+.active-link {
+  color: #4caf50;
+  background: #f0fdf4;
+  font-weight: 700;
+}
+
+.cart-button {
+  position: relative;
+  background: #0f172a;
+  color: white !important;
+  padding: 0.8rem 1.8rem !important;
+  border-radius: 5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-left: 0.8rem;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-button:hover {
+  background: #1e293b;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+}
+
+.cart-badge {
+  background: #4caf50;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -6px;
+  right: -6px;
+}
+
+/* Hamburger (Mobile) */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0f172a;
+  position: relative;
+  padding: 0.5rem;
+}
+
+.hamburger-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.mobile-cart-badge {
+  background: #4caf50;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -2px;
+  right: -4px;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  background: #ffffff;
+  border-top: 1px solid #f1f5f9;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mobile-nav-link {
+  display: block;
+  color: #475569;
+  font-weight: 500;
+  padding: 0.8rem 1rem;
+  text-decoration: none;
+  border-radius: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.mobile-nav-link:hover {
+  color: #4caf50;
+  background: #f0fdf4;
+}
+
+.mobile-cart-link {
+  display: block;
+  background: #0f172a;
+  color: white;
+  font-weight: 700;
+  padding: 0.9rem 1rem;
+  border-radius: 0.8rem;
+  text-decoration: none;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .logo-name {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,146 @@
+.medicines-page {
+    padding: 60px 20px;
+    background-color: #f8fafc;
+    min-height: 100vh;
+}
+
+.medicines-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.medicines-header h1 {
+    font-size: 3rem;
+    color: #0f172a;
+    margin-bottom: 1rem;
+}
+
+.medicines-header p {
+    color: #64748b;
+    font-size: 1.2rem;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 3rem;
+    border: 1px solid #e2e8f0;
+    background: white;
+    color: #64748b;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: #4caf50;
+    color: #4caf50;
+}
+
+.filter-btn.active {
+    background: #4caf50;
+    color: white;
+    border-color: #4caf50;
+    box-shadow: 0 10px 15px rgba(76, 175, 80, 0.2);
+}
+
+.medicines-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.medicine-card {
+    background: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    transition: all 0.4s ease;
+    border: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+}
+
+.medicine-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 50px -10px rgba(0, 0, 0, 0.08);
+}
+
+.medicine-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    background: #f8fafc;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1.5rem;
+}
+
+.medicine-category {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #4caf50;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.medicine-info h3 {
+    font-size: 1.4rem;
+    color: #0f172a;
+    margin-bottom: 0.8rem;
+}
+
+.medicine-info p {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.medicine-footer {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.medicine-price {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.add-to-cart-btn {
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    border-radius: 3rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background: #4caf50;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .medicines-header h1 {
+        font-size: 2.2rem;
+    }
+}
